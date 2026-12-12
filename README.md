@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1800&color=FFFFFF&center=true&vCenter=true&width=450&lines=motion;we+ballin" />
@@ -55,4 +54,4 @@ just building things and figuring it out.
 <div align="center">
   <sub>nothing serious. just motion.</sub>
 </div>
-```
+
