@@ -14,7 +14,7 @@
 
 <br/>
 
-<sub>nothing much. just motion.</sub>
+<sub>motion</sub>
 
 </div>
 
