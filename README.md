@@ -1,10 +1,3 @@
-
 <div align="center">
-
-<img src="https://cdn.dribbble.com/userupload/19640575/file/original-d9607d0ca6d1538b927d64e6eaf33726.gif" width="100%" />
-
-<br/>
-
-<h2>motion</h2>
-
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1800&color=A3A3A3&center=true&vCenter=true&width=400&lines=motion;we+ballin" />
 </div>
