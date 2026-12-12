@@ -1,20 +1,6 @@
+
 <div align="center">
 
-# y3dh
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1800&color=888888&center=true&vCenter=true&width=500&lines=just+motion.;building+things%2C+quietly.;less+talk%2C+more+commits.;nothing+to+prove.;still+in+progress." />
-
-<br/>
-
-<sub>developer · curious mind · work in progress</sub>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=y3dh&show_icons=true&hide_border=true&bg_color=00000000&title_color=888888&text_color=888888&icon_color=888888" />
-
-<br/>
-
-<sub>motion</sub>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=2000&color=888888&center=true&vCenter=true&width=300&lines=motion" />
 
 </div>
-
